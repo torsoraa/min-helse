@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.8.7', PK='min-helse-preferences-v1', IK='min-helse-intakes-v1';
+const VERSION='0.8.8', PK='min-helse-preferences-v1', IK='min-helse-intakes-v1';
 const readLocal=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}};
 let prefs=readLocal(PK,{}), intakes=readLocal(IK,[]);
 const extras={hba1c_mmol_mol:['HbA1c (laboratorium)','mmol/mol'],systolic:['Blodtrykk systolisk','mmHg'],diastolic:['Blodtrykk diastolisk','mmHg'],pulse:['Hvilepuls','slag/min'],sleep:['Søvn','timer'],waist:['Midjemål','cm'],muscle:['Muskelmasse','kg'],fat:['Fettprosent','%'],cholesterol:['Totalkolesterol','mmol/L'],ldl:['LDL','mmol/L'],hdl:['HDL','mmol/L'],triglycerides:['Triglyserider','mmol/L'],egfr:['eGFR','ml/min/1,73 m²'],water:['Væskeinntak','ml']};
