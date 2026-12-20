@@ -3,3 +3,4 @@
 #analysis,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.6;margin:12px 0} .record{flex-wrap:wrap}
 
 .weight-bubble{background:#356c9b;border-radius:12px;width:82px;height:65px}.record-time{min-width:42px;font-variant-numeric:tabular-nums}.record-note{flex:1;min-width:80px;overflow-wrap:anywhere}.estimated-mark{color:#60766b;font-size:14px}
+.periodnav{display:flex;align-items:center;background:#287b54;color:white;border-radius:10px;text-align:center;margin:12px 0}.periodnav button{width:42px;margin:0;font-size:24px}.periodnav strong{flex:1}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin:16px 0}.metric{display:flex;flex-direction:column;align-items:center;gap:5px}.metric .bubble{width:76px;height:76px;font-size:20px}.metric small{font-size:11px}.metric .amber{background:#a76c0a}.metric .blue{background:#356c9b;border-radius:12px}.metric-detail{font-size:13px;text-align:center;margin:8px 0}
