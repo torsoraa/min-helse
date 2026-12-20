@@ -28,3 +28,7 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.8.8 INTERN TEST – alle sju valg tilgjengelige etter ny aksept. Kun fiktive data. Ikke klinisk validert; ikke distribuer før regulatorisk avklaring. HbA1c ADAG testomregning; varsler kun ved manuell registrering.
 
 0.8.9: Intern test, versjonerte skript-URLer og cache 089. Alle sju valg tilgjengelige etter ny aksept. Ikke klinisk validert.
+
+0.8.11: Blodsukkergraf med 15 SVG-enheter ekstra målområde på hver side av tidsaksen.
+
+0.8.11: Ingen øvre numerisk grense for blodsukker; positive endelige tall. Blodsukkerbaserte popupvarsler fjernet, erstattet med statisk informasjon og kilde. Blodtrykksvarsler uendret.
