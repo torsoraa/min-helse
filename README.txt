@@ -20,3 +20,5 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.8.3: Daglig helsesjekk, kontroll av manuelle målinger. Varsler er ikke klinisk validert, ikke kontinuerlig overvåking.
 
 0.8.4: Gjennomført-hake, registreringsrekker, kalender og milepæler basert på unike lokale datoer.
+
+0.8.6: Avansert aktivering, lokal akseptlogg, sperrede medisinske varsler og AI, e-posttilbakemelding. HbA1c-estimat ikke implementert. Kun syntakskontroll; ikke juridisk eller klinisk godkjent.

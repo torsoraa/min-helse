@@ -15,7 +15,7 @@ const explain=document.createElement('p');explain.textContent='Velg Del med Chat
 const share=document.createElement('button');share.type='button';share.textContent='Del med ChatGPT';guide.append(share);
 const message=document.createElement('p');message.setAttribute('role','status');message.setAttribute('aria-live','polite');
 const filename=()=> 'Min-Helse-Analyse-'+dayKey(new Date())+'.json';
-const consent=()=>confirm('Filen inneholder sensitive helsedata, inkludert medisinhistorikk. ChatGPT er en ekstern tjeneste. Del bare dersom du ønsker dette. Fortsette?');
+const consent=()=>confirm('Filen inneholder sensitive helsedata, eventuelt medisinhistorikk. ChatGPT er en ekstern tjeneste. Del bare dersom du ønsker dette. Fortsette?');
 const file=()=>new File([JSON.stringify(aiFile(),null,2)],filename(),{type:'application/json'});
 share.onclick=async()=>{if(!consent())return;try{const f=file();if(!navigator.share||!navigator.canShare?.({files:[f]})){message.textContent='Direkte fildeling er ikke tilgjengelig. Bruk Last ned analysefil nedenfor.';return;}await navigator.share({files:[f]});message.textContent='Delingsmenyen er ferdig. Kontroller at filen er vedlagt i ChatGPT før du sender.';}catch(e){message.textContent=e.name==='AbortError'?'Deling avbrutt.':'Deling mislyktes. Bruk Last ned analysefil.';}};
 $('aiDownload').onclick=()=>{if(!consent())return;const f=file();download(f.name,f,f.type);message.textContent='Nedlasting startet: '+f.name+'. Se Nedlastinger hvis filen ikke åpnes automatisk.';};
