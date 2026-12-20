@@ -3,4 +3,4 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   X-Frame-Options: DENY
-  Permissions-Policy: geolocation=(), microphone=(), camera=(self)
+  Permissions-Policy: geolocation=(), microphone=(), camera=()

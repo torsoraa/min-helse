@@ -1,7 +1,7 @@
-Min Helse 0.8.0 – utviklingsversjon
+Min Helse 0.8.2 – utviklingsversjon
 Bygger på vedlagt 0.6.6. Publiser filene i samme mappe og på samme origin som før for å beholde nettleserdata. Ta full sikkerhetskopi før oppdatering. Service worker cache er oppdatert.
 Nytt: introduksjon, tilpassbar oversikt, ekstra målinger, dosehistorikk, faktisk inntak, behandlingsmarkører, perioder, datadekning, ukeoppsummering, AI-valg, utvidet eksport og sikkerhetskopi.
-Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever native integrasjon. Kamera har manuell kontroll og eksperimentell tekstgjenkjenning kun der TextDetector støttes. PDF beholder eksisterende rapportfunksjon; nye måletyper og faktisk inntak er ikke inkludert i PDF. Ingen full anonymisering eller kryptering. Ingen taleintegrasjon utover tastaturets diktering. JavaScript syntakskontroll utført; ikke full nettleser- eller Android-test. Ikke validert som medisinsk utstyr.
+Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever native integrasjon. Fotoopplasting og bildegjenkjenning er fjernet. PDF beholder eksisterende rapportfunksjon; nye måletyper og faktisk inntak er ikke inkludert i PDF. Ingen full anonymisering eller kryptering. Ingen taleintegrasjon utover tastaturets diktering. JavaScript syntakskontroll utført; ikke full nettleser- eller Android-test. Ikke validert som medisinsk utstyr.
 
 0.7.2: Langtidsblodsukker, blodtrykk og kolesterol ligger under Andre registreringer, lukket som standard.
 
@@ -12,3 +12,7 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.7.5: Rapporter har valget Alle registrerte data, uten tidsavgrensning. Eksisterende rapportinnhold beholdt.
 
 0.8.0: Veiledet AI-analyse, medisinsk forbehold, lokal fildeling der støttet og enhetstilpasset nedlastingshjelp. Ikke full kvalitetsrevisjon.
+
+0.8.2: Fjernet fotoopplasting for målinger og medisiner, beholdt medisinlisten og filimport for data. Kamera deaktivert i serverpolicy der støttet.
+
+0.8.2: Del med lege: valgfri periode og datakategorier, lokal rapport, kort Helsenorge-melding, teksteksport og utskrift/PDF via nettleser. Ingen direkte integrasjon.

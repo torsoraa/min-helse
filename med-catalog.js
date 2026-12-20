@@ -1,0 +1,4 @@
+'use strict';
+const catalog={'Diabetes type 2':['Metformin','Ozempic','Rybelsus','Trulicity','Mounjaro','Jardiance','Forxiga','Januvia','Amaryl'],'Kombinasjonspreparater':['Synjardy','Xigduo','Janumet'],'Insulin':['NovoRapid','Fiasp','Humalog','Lantus','Toujeo','Tresiba'],'Vektreduksjon':['Wegovy','Saxenda','Mysimba'],'Kolesterol':['Atorvastatin','Rosuvastatin','Simvastatin','Ezetimib'],'Blodtrykk':['Ramipril','Enalapril','Candesartan','Losartan','Amlodipin','Metoprolol'],'Blodfortynnende':['Albyl-E','Eliquis','Xarelto','Marevan']};
+for(const [group,names] of Object.entries(catalog)){const g=document.createElement('optgroup');g.label=group;for(const name of names){const o=document.createElement('option');o.value=name;o.textContent=name;g.append(o)}$('medPreset').append(g)}
+$('medPreset').onchange=()=>{if($('medPreset').value)$('medName').value=$('medPreset').value; $('medDose').focus()};
