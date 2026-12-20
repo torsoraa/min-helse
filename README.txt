@@ -1,4 +1,4 @@
-Min Helse 0.8.3 – utviklingsversjon
+Min Helse 0.8.4 – utviklingsversjon
 Bygger på vedlagt 0.6.6. Publiser filene i samme mappe og på samme origin som før for å beholde nettleserdata. Ta full sikkerhetskopi før oppdatering. Service worker cache er oppdatert.
 Nytt: introduksjon, tilpassbar oversikt, ekstra målinger, dosehistorikk, faktisk inntak, behandlingsmarkører, perioder, datadekning, ukeoppsummering, AI-valg, utvidet eksport og sikkerhetskopi.
 Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever native integrasjon. Fotoopplasting og bildegjenkjenning er fjernet. PDF beholder eksisterende rapportfunksjon; nye måletyper og faktisk inntak er ikke inkludert i PDF. Ingen full anonymisering eller kryptering. Ingen taleintegrasjon utover tastaturets diktering. JavaScript syntakskontroll utført; ikke full nettleser- eller Android-test. Ikke validert som medisinsk utstyr.
@@ -18,3 +18,5 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.8.2: Del med lege: valgfri periode og datakategorier, lokal rapport, kort Helsenorge-melding, teksteksport og utskrift/PDF via nettleser. Ingen direkte integrasjon.
 
 0.8.3: Daglig helsesjekk, kontroll av manuelle målinger. Varsler er ikke klinisk validert, ikke kontinuerlig overvåking.
+
+0.8.4: Gjennomført-hake, registreringsrekker, kalender og milepæler basert på unike lokale datoer.
