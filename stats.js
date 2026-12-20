@@ -1,5 +1,5 @@
 'use strict';
-function bounds(){let p=$('period').value,now=new Date(),end=dayKey(now),start='';if(p==='custom'){start=$('from').value;end=$('to').value||end}else if(+p){let d=new Date(now);d.setDate(d.getDate()-Number(p)+1);start=dayKey(d)}return [start,end]}
+function bounds(){let p=$('period').value,now=new Date(),end=dayKey(now),start='';if(p==='0'){let days=data.filter(r=>Number.isFinite(Date.parse(r.timestamp))).map(r=>dayKey(r.timestamp)).sort();return [days[0]||end,days.at(-1)||end]}if(p==='custom'){start=$('from').value;end=$('to').value||end}else if(+p){let d=new Date(now);d.setDate(d.getDate()-Number(p)+1);start=dayKey(d)}return [start,end]}
 function statsRows(b=bounds()){return data.filter(r=>(!b[0]||dayKey(r.timestamp)>=b[0])&&dayKey(r.timestamp)<=b[1]).sort((a,b)=>Date.parse(b.timestamp)-Date.parse(a.timestamp))}
 function limits(){let l=+$('lowGoal').value,h=+$('highGoal').value;return l>0&&h>l?[l,h]:[3.9,10]}
 function metrics(rows){let v=rows.map(r=>r.blodsukker_mmol_L).filter(Number.isFinite),m=avg(v),[l,h]=limits();return {v,m,sd:v.length?Math.sqrt(avg(v.map(x=>(x-m)**2))):null,high:v.filter(x=>x>h).length,low:v.filter(x=>x<l).length,l,h}}
