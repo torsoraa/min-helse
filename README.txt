@@ -26,3 +26,5 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.8.7: Historikk først, registreringskalender og milepæler i lukkede detaljer. Milepæler hver 30. dag til 330 og ved 365.
 
 0.8.8 INTERN TEST – alle sju valg tilgjengelige etter ny aksept. Kun fiktive data. Ikke klinisk validert; ikke distribuer før regulatorisk avklaring. HbA1c ADAG testomregning; varsler kun ved manuell registrering.
+
+0.8.9: Intern test, versjonerte skript-URLer og cache 089. Alle sju valg tilgjengelige etter ny aksept. Ikke klinisk validert.

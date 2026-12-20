@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-const key='min-helse-advanced-consent', terms='2026-12-20-v2';
+const key='min-helse-advanced-consent', terms='2026-12-20-v3';
 const items=[['stats','Utvidet helsestatistikk',true],['hba','Estimert HbA1c',true],['compare','Sammenligning av behandlingsperioder',true],['ai','Ekstern AI-analyse',true],['glucose','Medisinske blodsukkervarsler',true],['bp','Medisinske blodtrykksvarsler',true],['help','Målebasert veiledning om helsehjelp',true]];
 let state=readLocal(key,{});if(!state||state.terms!==terms||!Array.isArray(state.enabled)||!Array.isArray(state.events))state={terms,accepted:null,enabled:[],events:[]};
 const active=k=>!!state.accepted&&items.some(x=>x[0]===k&&x[2])&&state.enabled.includes(k);
@@ -8,7 +8,7 @@ const section=node('section',null,document.querySelector('main'));section.id='ad
 node('p','Frivillig bruk. Appen erstatter ikke medisinsk rådgivning, diagnostisering eller behandling. Beregninger kan være feil eller ufullstendige. Fravær av varsel betyr ikke at helsetilstanden er trygg. Ikke endre behandling basert på appen alene. Appen overvåker ikke kontinuerlig. Ved akutt fare ring 113, ved behov for rask hjelp ring 116 117.',a);
 node('p','Utviklerens ansvar begrenses bare i den grad loven tillater. Ufravikelige rettigheter påvirkes ikke. Aksept lagres lokalt med tidspunkt og versjon. Vilkår '+terms+'.',a);
 const accept=node('input',null,node('label','Jeg har lest og forstått informasjonen og velger frivillig å bruke tilgjengelige avanserte funksjoner. ',a));accept.type='checkbox';accept.checked=!!state.accepted;
-node('p','Intern utviklingsversjon – kun testing med fiktive data. Ikke klinisk validert eller godkjent for medisinsk bruk.',a);
+node('p','Intern utviklingsversjon v0.8.9 – kun testing med fiktive data. Ikke klinisk validert eller godkjent for medisinsk bruk.',a);
 const controls=[];const msg=node('p',null,a);msg.setAttribute('role','status');
 function persist(next){try{localStorage.setItem(key,JSON.stringify(next));state=next;msg.textContent='Valg lagret lokalt.';return true}catch{msg.textContent='Kunne ikke lagre valg.';return false}}
 function change(enabled,accepted,event){persist({...state,terms,accepted,enabled,events:[...state.events,{event,at:new Date().toISOString(),app:VERSION,terms,enabled} ]});sync();render()}
