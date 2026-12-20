@@ -22,3 +22,5 @@ Begrensninger: Health Connect og biometrisk lås er ikke implementert; krever na
 0.8.4: Gjennomført-hake, registreringsrekker, kalender og milepæler basert på unike lokale datoer.
 
 0.8.6: Avansert aktivering, lokal akseptlogg, sperrede medisinske varsler og AI, e-posttilbakemelding. HbA1c-estimat ikke implementert. Kun syntakskontroll; ikke juridisk eller klinisk godkjent.
+
+0.8.7: Historikk først, registreringskalender og milepæler i lukkede detaljer. Milepæler hver 30. dag til 330 og ved 365.
