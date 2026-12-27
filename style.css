@@ -12,4 +12,9 @@
 
 .habit-done{color:#287858;font-weight:700}.habit-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.habit-metrics>div{border:1px solid #b5c9be;border-radius:10px;padding:10px}.habit-metrics strong,.habit-metrics span{display:block}.habit-metrics strong{font-size:1.4rem}.habit-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.habit-day{padding:7px 1px;border:1px solid #b5c9be;border-radius:6px;font-size:.85rem}.habit-complete{background:#287858;color:white}.habit-future{opacity:.45}.habit-card h4{margin-bottom:8px}
 
-.glucose-info{font-size:.9rem;margin: .35rem 0 .7rem;line-height:1.5}.glucose-info summary{cursor:pointer;font-weight:600}.glucose-info a{color:inherit;text-decoration:underline}
+/* Daily check-in: compact, accessible choice rows. */
+#checkin fieldset{min-width:0;margin:12px 0;padding:8px 12px;border:1px solid #b7cbbf;border-radius:10px}
+#checkin fieldset legend{padding:0 5px;font-weight:600}
+#checkin fieldset label{display:flex;align-items:center;gap:12px;min-height:44px;margin:0;padding:7px 0;cursor:pointer;line-height:1.35}
+#checkin fieldset input[type=radio],#checkin fieldset input[type=checkbox]{display:inline-block;flex:0 0 20px;width:20px;height:20px;margin:0;padding:0;accent-color:#287b54}
+#checkin fieldset input:focus-visible{outline:2px solid #287b54;outline-offset:3px}

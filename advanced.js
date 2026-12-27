@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
 const key='min-helse-advanced-consent', terms='2026-12-20-v3';
-const items=[['stats','Utvidet helsestatistikk',true],['hba','Estimert HbA1c',true],['compare','Sammenligning av behandlingsperioder',true],['ai','Ekstern AI-analyse',true],['bp','Medisinske blodtrykksvarsler',true],['help','Målebasert veiledning om helsehjelp',true]];
+const items=[['stats','Utvidet helsestatistikk',true],['hba','Estimert HbA1c',true],['compare','Sammenligning av behandlingsperioder',true],['ai','Ekstern AI-analyse',true],['glucose','Medisinske blodsukkervarsler',true],['bp','Medisinske blodtrykksvarsler',true],['help','Målebasert veiledning om helsehjelp',true]];
 let state=readLocal(key,{});if(!state||state.terms!==terms||!Array.isArray(state.enabled)||!Array.isArray(state.events))state={terms,accepted:null,enabled:[],events:[]};
 const active=k=>!!state.accepted&&items.some(x=>x[0]===k&&x[2])&&state.enabled.includes(k);
 const section=node('section',null,document.querySelector('main'));section.id='advanced';section.hidden=true;const a=node('article',null,section);node('h2','Avanserte helsefunksjoner',a);
